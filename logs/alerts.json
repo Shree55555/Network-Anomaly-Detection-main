@@ -1,0 +1,380 @@
+[
+  {
+    "timestamp": "2026-06-09T16:05:21.169204",
+    "severity": "HIGH",
+    "anomaly_type": "DoS / Flood Attack",
+    "confidence": 100.0,
+    "record": {
+      "duration": 0.04,
+      "bytes_sent": 236.0,
+      "bytes_received": 105.0,
+      "packets_sent": 1.0,
+      "packets_received": 1.0,
+      "port": 57227.0,
+      "protocol": 0.0,
+      "failed_logins": 0.0,
+      "num_connections": 132.0,
+      "label": 1.0
+    },
+    "message": "[HIGH] DoS / Flood Attack detected with 100.0% confidence."
+  },
+  {
+    "timestamp": "2026-06-09T16:05:21.280745",
+    "severity": "HIGH",
+    "anomaly_type": "DoS / Flood Attack",
+    "confidence": 100.0,
+    "record": {
+      "duration": 0.03,
+      "bytes_sent": 200.0,
+      "bytes_received": 63.0,
+      "packets_sent": 2.0,
+      "packets_received": 0.0,
+      "port": 54680.0,
+      "protocol": 0.0,
+      "failed_logins": 0.0,
+      "num_connections": 143.0,
+      "label": 1.0
+    },
+    "message": "[HIGH] DoS / Flood Attack detected with 100.0% confidence."
+  },
+  {
+    "timestamp": "2026-06-09T16:05:21.632372",
+    "severity": "HIGH",
+    "anomaly_type": "DoS / Flood Attack",
+    "confidence": 100.0,
+    "record": {
+      "duration": 0.02,
+      "bytes_sent": 266.0,
+      "bytes_received": 120.0,
+      "packets_sent": 4.0,
+      "packets_received": 1.0,
+      "port": 12094.0,
+      "protocol": 0.0,
+      "failed_logins": 0.0,
+      "num_connections": 119.0,
+      "label": 1.0
+    },
+    "message": "[HIGH] DoS / Flood Attack detected with 100.0% confidence."
+  },
+  {
+    "timestamp": "2026-06-09T16:05:21.790894",
+    "severity": "HIGH",
+    "anomaly_type": "DoS / Flood Attack",
+    "confidence": 100.0,
+    "record": {
+      "duration": 0.6,
+      "bytes_sent": 103233.0,
+      "bytes_received": 486.0,
+      "packets_sent": 565.0,
+      "packets_received": 6.0,
+      "port": 80.0,
+      "protocol": 1.0,
+      "failed_logins": 0.0,
+      "num_connections": 228.0,
+      "label": 1.0
+    },
+    "message": "[HIGH] DoS / Flood Attack detected with 100.0% confidence."
+  },
+  {
+    "timestamp": "2026-06-09T16:05:22.053763",
+    "severity": "HIGH",
+    "anomaly_type": "DoS / Flood Attack",
+    "confidence": 100.0,
+    "record": {
+      "duration": 0.24,
+      "bytes_sent": 235.0,
+      "bytes_received": 114.0,
+      "packets_sent": 3.0,
+      "packets_received": 1.0,
+      "port": 42306.0,
+      "protocol": 0.0,
+      "failed_logins": 0.0,
+      "num_connections": 157.0,
+      "label": 1.0
+    },
+    "message": "[HIGH] DoS / Flood Attack detected with 100.0% confidence."
+  },
+  {
+    "timestamp": "2026-06-09T16:05:22.244229",
+    "severity": "HIGH",
+    "anomaly_type": "DoS / Flood Attack",
+    "confidence": 99.9,
+    "record": {
+      "duration": 0.28,
+      "bytes_sent": 85857.0,
+      "bytes_received": 708.0,
+      "packets_sent": 565.0,
+      "packets_received": 5.0,
+      "port": 443.0,
+      "protocol": 2.0,
+      "failed_logins": 0.0,
+      "num_connections": 198.0,
+      "label": 1.0
+    },
+    "message": "[HIGH] DoS / Flood Attack detected with 99.9% confidence."
+  },
+  {
+    "timestamp": "2026-06-09T16:05:22.456508",
+    "severity": "HIGH",
+    "anomaly_type": "DoS / Flood Attack",
+    "confidence": 100.0,
+    "record": {
+      "duration": 0.59,
+      "bytes_sent": 89755.0,
+      "bytes_received": 640.0,
+      "packets_sent": 537.0,
+      "packets_received": 1.0,
+      "port": 443.0,
+      "protocol": 2.0,
+      "failed_logins": 0.0,
+      "num_connections": 207.0,
+      "label": 1.0
+    },
+    "message": "[HIGH] DoS / Flood Attack detected with 100.0% confidence."
+  },
+  {
+    "timestamp": "2026-06-09T16:05:22.760414",
+    "severity": "HIGH",
+    "anomaly_type": "DoS / Flood Attack",
+    "confidence": 100.0,
+    "record": {
+      "duration": 0.02,
+      "bytes_sent": 266.0,
+      "bytes_received": 120.0,
+      "packets_sent": 4.0,
+      "packets_received": 1.0,
+      "port": 12094.0,
+      "protocol": 0.0,
+      "failed_logins": 0.0,
+      "num_connections": 119.0,
+      "label": 1.0
+    },
+    "message": "[HIGH] DoS / Flood Attack detected with 100.0% confidence."
+  },
+  {
+    "timestamp": "2026-06-09T16:05:22.843929",
+    "severity": "HIGH",
+    "anomaly_type": "DoS / Flood Attack",
+    "confidence": 100.0,
+    "record": {
+      "duration": 0.55,
+      "bytes_sent": 90649.0,
+      "bytes_received": 392.0,
+      "packets_sent": 540.0,
+      "packets_received": 4.0,
+      "port": 443.0,
+      "protocol": 2.0,
+      "failed_logins": 0.0,
+      "num_connections": 243.0,
+      "label": 1.0
+    },
+    "message": "[HIGH] DoS / Flood Attack detected with 100.0% confidence."
+  },
+  {
+    "timestamp": "2026-06-09T16:05:23.282698",
+    "severity": "CRITICAL",
+    "anomaly_type": "Brute Force Attack",
+    "confidence": 100.0,
+    "record": {
+      "duration": 2.13,
+      "bytes_sent": 394.0,
+      "bytes_received": 155.0,
+      "packets_sent": 2.0,
+      "packets_received": 3.0,
+      "port": 22.0,
+      "protocol": 0.0,
+      "failed_logins": 19.0,
+      "num_connections": 54.0,
+      "label": 1.0
+    },
+    "message": "[CRITICAL] Brute Force Attack detected with 100.0% confidence."
+  },
+  {
+    "timestamp": "2026-06-09T16:05:23.702885",
+    "severity": "CRITICAL",
+    "anomaly_type": "Brute Force Attack",
+    "confidence": 100.0,
+    "record": {
+      "duration": 1.91,
+      "bytes_sent": 275.0,
+      "bytes_received": 243.0,
+      "packets_sent": 4.0,
+      "packets_received": 4.0,
+      "port": 22.0,
+      "protocol": 0.0,
+      "failed_logins": 18.0,
+      "num_connections": 53.0,
+      "label": 1.0
+    },
+    "message": "[CRITICAL] Brute Force Attack detected with 100.0% confidence."
+  },
+  {
+    "timestamp": "2026-06-09T16:05:23.714407",
+    "severity": "HIGH",
+    "anomaly_type": "DoS / Flood Attack",
+    "confidence": 100.0,
+    "record": {
+      "duration": 0.55,
+      "bytes_sent": 90649.0,
+      "bytes_received": 392.0,
+      "packets_sent": 540.0,
+      "packets_received": 4.0,
+      "port": 443.0,
+      "protocol": 2.0,
+      "failed_logins": 0.0,
+      "num_connections": 243.0,
+      "label": 1.0
+    },
+    "message": "[HIGH] DoS / Flood Attack detected with 100.0% confidence."
+  },
+  {
+    "timestamp": "2026-06-09T16:05:24.152232",
+    "severity": "CRITICAL",
+    "anomaly_type": "Brute Force Attack",
+    "confidence": 100.0,
+    "record": {
+      "duration": 2.13,
+      "bytes_sent": 394.0,
+      "bytes_received": 155.0,
+      "packets_sent": 2.0,
+      "packets_received": 3.0,
+      "port": 22.0,
+      "protocol": 0.0,
+      "failed_logins": 19.0,
+      "num_connections": 54.0,
+      "label": 1.0
+    },
+    "message": "[CRITICAL] Brute Force Attack detected with 100.0% confidence."
+  },
+  {
+    "timestamp": "2026-06-09T16:05:24.385631",
+    "severity": "HIGH",
+    "anomaly_type": "DoS / Flood Attack",
+    "confidence": 100.0,
+    "record": {
+      "duration": 0.12,
+      "bytes_sent": 243.0,
+      "bytes_received": 102.0,
+      "packets_sent": 3.0,
+      "packets_received": 0.0,
+      "port": 63282.0,
+      "protocol": 1.0,
+      "failed_logins": 0.0,
+      "num_connections": 152.0,
+      "label": 1.0
+    },
+    "message": "[HIGH] DoS / Flood Attack detected with 100.0% confidence."
+  },
+  {
+    "timestamp": "2026-06-09T16:05:24.574448",
+    "severity": "CRITICAL",
+    "anomaly_type": "Brute Force Attack",
+    "confidence": 100.0,
+    "record": {
+      "duration": 1.91,
+      "bytes_sent": 275.0,
+      "bytes_received": 243.0,
+      "packets_sent": 4.0,
+      "packets_received": 4.0,
+      "port": 22.0,
+      "protocol": 0.0,
+      "failed_logins": 18.0,
+      "num_connections": 53.0,
+      "label": 1.0
+    },
+    "message": "[CRITICAL] Brute Force Attack detected with 100.0% confidence."
+  },
+  {
+    "timestamp": "2026-06-09T16:05:24.957448",
+    "severity": "HIGH",
+    "anomaly_type": "DoS / Flood Attack",
+    "confidence": 100.0,
+    "record": {
+      "duration": 0.04,
+      "bytes_sent": 236.0,
+      "bytes_received": 105.0,
+      "packets_sent": 1.0,
+      "packets_received": 1.0,
+      "port": 57227.0,
+      "protocol": 0.0,
+      "failed_logins": 0.0,
+      "num_connections": 132.0,
+      "label": 1.0
+    },
+    "message": "[HIGH] DoS / Flood Attack detected with 100.0% confidence."
+  },
+  {
+    "timestamp": "2026-06-09T16:05:25.399254",
+    "severity": "HIGH",
+    "anomaly_type": "DoS / Flood Attack",
+    "confidence": 100.0,
+    "record": {
+      "duration": 0.12,
+      "bytes_sent": 243.0,
+      "bytes_received": 102.0,
+      "packets_sent": 3.0,
+      "packets_received": 0.0,
+      "port": 63282.0,
+      "protocol": 1.0,
+      "failed_logins": 0.0,
+      "num_connections": 152.0,
+      "label": 1.0
+    },
+    "message": "[HIGH] DoS / Flood Attack detected with 100.0% confidence."
+  },
+  {
+    "timestamp": "2026-06-09T16:05:26.692151",
+    "severity": "HIGH",
+    "anomaly_type": "DoS / Flood Attack",
+    "confidence": 100.0,
+    "record": {
+      "duration": 0.04,
+      "bytes_sent": 236.0,
+      "bytes_received": 105.0,
+      "packets_sent": 1.0,
+      "packets_received": 1.0,
+      "port": 57227.0,
+      "protocol": 0.0,
+      "failed_logins": 0.0,
+      "num_connections": 132.0,
+      "label": 1.0
+    },
+    "message": "[HIGH] DoS / Flood Attack detected with 100.0% confidence."
+  },
+  {
+    "timestamp": "2026-06-23T12:11:24.118274",
+    "severity": "HIGH",
+    "anomaly_type": "DoS / Flood Attack",
+    "confidence": 100.0,
+    "record": {
+      "duration": 0.12,
+      "bytes_sent": 63333,
+      "bytes_received": 315,
+      "packets_sent": 525,
+      "packets_received": 0,
+      "port": 443,
+      "protocol": 0,
+      "failed_logins": 0,
+      "num_connections": 228
+    },
+    "message": "[HIGH] DoS / Flood Attack detected with 100.0% confidence."
+  },
+  {
+    "timestamp": "2026-06-23T12:11:25.474390",
+    "severity": "HIGH",
+    "anomaly_type": "DoS / Flood Attack",
+    "confidence": 99.8,
+    "record": {
+      "duration": 0.05,
+      "bytes_sent": 265,
+      "bytes_received": 137,
+      "packets_sent": 2,
+      "packets_received": 0,
+      "port": 45476,
+      "protocol": 1,
+      "failed_logins": 0,
+      "num_connections": 172
+    },
+    "message": "[HIGH] DoS / Flood Attack detected with 99.8% confidence."
+  }
+]
